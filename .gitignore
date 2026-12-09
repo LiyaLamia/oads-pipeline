@@ -1,0 +1,13 @@
+*
+!*/
+!*.py
+!*.yaml
+!*.yml
+!*.md
+!*.sh
+!*.slurm
+!requirements.txt
+!scripts/*.csv
+!.gitignore
+pipeline_out/
+__pycache__/

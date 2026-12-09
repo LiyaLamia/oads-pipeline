@@ -1,0 +1,328 @@
+level,pattern,service,service_type,note
+host,github.com,GitHub,Code hosting,repositories; granularity reported separately
+host,gist.github.com,GitHub Gist,Snippets & raw files,
+host,gist.githubusercontent.com,GitHub Gist,Snippets & raw files,
+host,raw.githubusercontent.com,GitHub raw files,Snippets & raw files,
+host,raw.github.com,GitHub raw files,Snippets & raw files,old raw host
+host,codeload.github.com,GitHub raw files,Snippets & raw files,archive downloads
+wildcard,githubusercontent.com,GitHub raw files,Snippets & raw files,user-images / cloud uploads
+host,docs.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,help.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,api.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,developer.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,guides.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,pages.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,desktop.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,copilot.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,codeql.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,octoverse.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,securitylab.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,git-lfs.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,status.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,training.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,shop.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,try.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,resources.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,classroom.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,education.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,blog.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,cli.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+host,enterprise.github.com,GitHub (company site),Company / vendor site,GitHub's own site
+wildcard,github.com,GitHub Pages,Project pages & web apps,legacy user.github.com Pages (before 2013); GitHub's own subdomains listed above
+domain,github.io,GitHub Pages,Project pages & web apps,
+domain,git.io,git.io (GitHub shortener),Unresolved pointer,resolve via crawl final URL
+host,anonymous.4open.science,Anonymous GitHub,Code hosting,anonymized repos for double-blind review
+host,github,Truncated URL,Extraction defect,cut at first dot; target lost
+host,www,Truncated URL,Extraction defect,cut at first dot; target lost
+host,(no host),Unparseable URL,Extraction defect,
+host,localhost,Local address,Extraction defect,localhost / loopback
+host,127.0.0.1,Local address,Extraction defect,localhost / loopback
+host,gitlab.com,GitLab,Code hosting,
+host,docs.gitlab.com,GitLab (company site),Company / vendor site,
+host,about.gitlab.com,GitLab (company site),Company / vendor site,
+domain,gitlab.io,GitLab Pages,Project pages & web apps,
+domain,bitbucket.org,Bitbucket,Code hosting,
+wildcard,bitbucket.org,Bitbucket Pages,Project pages & web apps,user.bitbucket.org
+domain,bitbucket.io,Bitbucket Pages,Project pages & web apps,
+domain,sourceforge.net,SourceForge,Code hosting,
+domain,sf.net,SourceForge,Code hosting,
+domain,hepforge.org,HepForge,Code hosting,HEP project hosting
+host,r-forge.r-project.org,R-Forge,Code hosting,
+host,code.google.com,Google Code (defunct),Code hosting,shut down 2016
+host,colab.research.google.com,Google Colab,Project pages & web apps,notebook environment (runs code; not a repository)
+domain,gitee.com,Gitee,Code hosting,
+domain,codeberg.org,Codeberg,Code hosting,
+domain,launchpad.net,Launchpad,Code hosting,
+host,sites.google.com,Google Sites,Project pages & web apps,
+domain,readthedocs.io,Read the Docs,Project pages & web apps,
+domain,readthedocs.org,Read the Docs,Project pages & web apps,
+domain,shinyapps.io,Shiny apps,Project pages & web apps,
+domain,herokuapp.com,Heroku apps,Project pages & web apps,
+domain,netlify.app,Netlify,Project pages & web apps,
+host,drive.google.com,Google Drive,Cloud storage,
+host,docs.google.com,Google Drive,Cloud storage,
+host,storage.googleapis.com,Google Cloud Storage,Cloud storage,
+host,commondatastorage.googleapis.com,Google Cloud Storage,Cloud storage,
+domain,dropbox.com,Dropbox,Cloud storage,
+domain,box.com,Box,Cloud storage,
+domain,onedrive.live.com,OneDrive,Cloud storage,
+host,1drv.ms,OneDrive,Cloud storage,
+host,pan.baidu.com,Baidu Pan,Cloud storage,
+domain,amazonaws.com,Amazon S3,Cloud storage,
+domain,zenodo.org,Zenodo,Research data repository,
+domain,figshare.com,Figshare,Research data repository,
+domain,datadryad.org,Dryad,Research data repository,
+domain,osf.io,OSF,Research data repository,
+host,data.mendeley.com,Mendeley Data,Research data repository,
+host,dataverse.harvard.edu,Harvard Dataverse,Research data repository,
+host,data.csiro.au,CSIRO Data Access Portal,Research data repository,
+domain,pangaea.de,PANGAEA,Research data repository,
+domain,huggingface.co,Hugging Face,ML model & dataset hubs,
+domain,kaggle.com,Kaggle,ML model & dataset hubs,
+domain,paperswithcode.com,Papers with Code,ML model & dataset hubs,
+domain,openml.org,OpenML,ML model & dataset hubs,
+domain,grand-challenge.org,Grand Challenge,ML model & dataset hubs,
+host,cran.r-project.org,CRAN,Package registry & software index,
+domain,pypi.org,PyPI,Package registry & software index,
+host,pypi.python.org,PyPI,Package registry & software index,
+domain,bioconductor.org,Bioconductor,Package registry & software index,
+domain,rdocumentation.org,RDocumentation,Package registry & software index,
+host,hub.docker.com,Docker Hub,Package registry & software index,
+domain,anaconda.org,Anaconda,Package registry & software index,
+domain,ctan.org,CTAN,Package registry & software index,
+domain,npmjs.com,npm,Package registry & software index,
+domain,ascl.net,ASCL,Package registry & software index,Astrophysics Source Code Library
+domain,netlib.org,Netlib,Package registry & software index,
+host,heasarc.gsfc.nasa.gov,HEASARC (NASA),Data archive & facility,
+domain,nasa.gov,NASA,Data archive & facility,"missions, archives (HEASARC, Fermi, LAMBDA, JPL)"
+wildcard,ipac.caltech.edu,NASA/IPAC archives,Data archive & facility,"IRSA, NED, Exoplanet Archive"
+host,cxc.harvard.edu,Chandra X-ray Center,Data archive & facility,
+host,snap.stanford.edu,SNAP,Data archive & facility,network datasets
+host,jsoc.stanford.edu,JSOC (SDO),Data archive & facility,
+host,archive.ics.uci.edu,UCI Machine Learning Repository,Data archive & facility,
+host,kdd.ics.uci.edu,UCI KDD Archive,Data archive & facility,
+host,mlr.cs.umass.edu,UCI Machine Learning Repository,Data archive & facility,mirror
+domain,lecun.com,yann.lecun.com (MNIST),Other website,personal page hosting MNIST
+domain,nist.gov,NIST,Data archive & facility,reference data
+domain,esa.int,ESA,Data archive & facility,archives and missions
+domain,stsci.edu,MAST (STScI),Data archive & facility,
+domain,nih.gov,NIH / NCBI,Data archive & facility,
+domain,ebi.ac.uk,EMBL-EBI,Data archive & facility,
+domain,rcsb.org,Protein Data Bank,Data archive & facility,
+host,ftp.ddbj.nig.ac.jp,DDBJ,Data archive & facility,
+host,ddbj.nig.ac.jp,DDBJ,Data archive & facility,
+host,genome.ucsc.edu,UCSC Genome Browser,Data archive & facility,
+host,hgdownload.cse.ucsc.edu,UCSC Genome Browser,Data archive & facility,
+host,hgdownload.soe.ucsc.edu,UCSC Genome Browser,Data archive & facility,
+domain,nitrc.org,NITRC,Data archive & facility,neuroimaging
+host,adni.loni.usc.edu,ADNI,Data archive & facility,
+host,ida.loni.usc.edu,ADNI,Data archive & facility,
+host,sipi.usc.edu,USC-SIPI Image Database,Data archive & facility,
+host,portal.gdc.cancer.gov,Genomic Data Commons,Data archive & facility,
+host,seer.cancer.gov,SEER,Data archive & facility,
+domain,physionet.org,PhysioNet,Data archive & facility,
+domain,u-strasbg.fr,CDS Strasbourg,Data archive & facility,"SIMBAD, VizieR"
+wildcard,cds.unistra.fr,CDS Strasbourg,Data archive & facility,
+host,cdsarc.unistra.fr,CDS Strasbourg,Data archive & facility,
+host,vizier.unistra.fr,CDS Strasbourg,Data archive & facility,
+host,simbad.unistra.fr,CDS Strasbourg,Data archive & facility,
+domain,sdss.org,SDSS,Data archive & facility,
+domain,sdss3.org,SDSS,Data archive & facility,
+domain,eso.org,ESO,Data archive & facility,
+domain,noaa.gov,NOAA,Data archive & facility,
+domain,nrao.edu,NRAO,Data archive & facility,observatory
+domain,lsst.org,Rubin Observatory (LSST),Data archive & facility,
+host,iraf.noao.edu,IRAF,Software project site,
+domain,noao.edu,NOAO,Data archive & facility,observatory
+domain,gemini.edu,Gemini Observatory,Data archive & facility,
+domain,iram.fr,IRAM,Data archive & facility,observatory
+domain,caha.es,Calar Alto Observatory,Data archive & facility,
+domain,nso.edu,National Solar Observatory,Data archive & facility,
+domain,lmsal.com,Lockheed Martin Solar & Astrophysics Lab,Data archive & facility,
+domain,sidc.be,SIDC (sunspot data),Data archive & facility,
+domain,aavso.org,AAVSO,Data archive & facility,
+domain,exoplanet.eu,Exoplanet Encyclopaedia,Data archive & facility,
+domain,exoplanets.org,Exoplanet Orbit Database,Data archive & facility,
+domain,tng-project.org,IllustrisTNG,Data archive & facility,simulation data
+domain,swift.ac.uk,UK Swift Science Data Centre,Data archive & facility,
+domain,dirac.ac.uk,DiRAC,Data archive & facility,HPC facility
+host,leda.univ-lyon1.fr,HyperLeda,Data archive & facility,
+host,atnf.csiro.au,ATNF,Data archive & facility,
+host,atoa.atnf.csiro.au,ATNF,Data archive & facility,
+host,svo2.cab.inta-csic.es,Spanish Virtual Observatory,Data archive & facility,
+host,wiserep.weizmann.ac.il,WISeREP,Data archive & facility,
+host,www2.keck.hawaii.edu,Keck Observatory,Data archive & facility,
+host,cfht.hawaii.edu,CFHT,Data archive & facility,
+host,ogle.astrouw.edu.pl,OGLE,Data archive & facility,
+host,hsc-release.mtk.nao.ac.jp,HSC data release,Data archive & facility,
+host,var.astro.cz,Variable star database,Data archive & facility,
+host,var2.astro.cz,Variable star database,Data archive & facility,
+host,cryst.ehu.es,Bilbao Crystallographic Server,Data archive & facility,
+host,pdg.lbl.gov,Particle Data Group,Data archive & facility,
+host,nndc.bnl.gov,NNDC,Data archive & facility,nuclear data
+host,www-nds.iaea.org,IAEA Nuclear Data Services,Data archive & facility,
+domain,gw-openscience.org,GWOSC,Data archive & facility,gravitational-wave data
+host,losc.ligo.org,GWOSC,Data archive & facility,
+host,dcc.ligo.org,LIGO Document Control Center,Data archive & facility,
+domain,ucar.edu,NCAR / UCAR,Data archive & facility,
+host,opendata.cern.ch,CERN Open Data,Data archive & facility,
+domain,lmfdb.org,LMFDB,Data archive & facility,math database
+domain,oeis.org,OEIS,Data archive & facility,math database
+host,konect.uni-koblenz.de,KONECT,Data archive & facility,network datasets
+host,networks.skewed.de,Netzschleuder,Data archive & facility,network datasets
+domain,caida.org,CAIDA,Data archive & facility,network data
+domain,statmt.org,Statistical MT (WMT data),Data archive & facility,
+host,catalog.ldc.upenn.edu,Linguistic Data Consortium,Data archive & facility,
+host,ldc.upenn.edu,Linguistic Data Consortium,Data archive & facility,
+host,mocap.cs.cmu.edu,CMU Motion Capture Database,Data archive & facility,
+host,lib.stat.cmu.edu,StatLib,Data archive & facility,
+domain,grouplens.org,GroupLens (MovieLens),Data archive & facility,
+domain,image-net.org,ImageNet,Data archive & facility,
+domain,pascal-network.org,PASCAL VOC,Data archive & facility,
+host,webscope.sandbox.yahoo.com,Yahoo Webscope,Data archive & facility,
+host,api.semanticscholar.org,Semantic Scholar API,Data archive & facility,paper metadata API
+domain,wikidata.org,Wikidata,Data archive & facility,
+domain,dbpedia.org,DBpedia,Data archive & facility,
+host,dumps.wikimedia.org,Wikimedia dumps,Data archive & facility,
+domain,openstreetmap.org,OpenStreetMap,Data archive & facility,
+domain,census.gov,US Census Bureau,Data archive & facility,statistical data portal
+domain,worldbank.org,World Bank data,Data archive & facility,statistical data portal
+domain,stlouisfed.org,FRED,Data archive & facility,statistical data portal
+domain,ourworldindata.org,Our World in Data,Data archive & facility,statistical data portal
+domain,copernicus.eu,Copernicus,Data archive & facility,
+host,root.cern.ch,ROOT,Software project site,
+host,graph-tool.skewed.de,graph-tool,Software project site,
+host,lammps.sandia.gov,LAMMPS,Software project site,
+domain,r-project.org,R project,Software project site,
+domain,scipy.org,SciPy,Software project site,
+domain,numpy.org,NumPy,Software project site,
+domain,matplotlib.org,Matplotlib,Software project site,
+domain,pydata.org,PyData projects,Software project site,"pandas, seaborn, numba"
+domain,scikit-learn.org,scikit-learn,Software project site,
+domain,tensorflow.org,TensorFlow,Software project site,
+domain,pytorch.org,PyTorch,Software project site,
+domain,keras.io,Keras,Software project site,
+domain,python.org,Python,Software project site,
+domain,sagemath.org,SageMath,Software project site,
+domain,astropy.org,Astropy,Software project site,
+domain,spacy.io,spaCy,Software project site,
+domain,nltk.org,NLTK,Software project site,
+domain,mc-stan.org,Stan,Software project site,
+domain,boost.org,Boost,Software project site,
+domain,gnu.org,GNU,Software project site,
+domain,apache.org,Apache,Software project site,
+domain,gap-system.org,GAP,Software project site,
+domain,gmplib.org,GMP,Software project site,
+domain,molpro.net,Molpro,Software project site,
+domain,itensor.org,ITensor,Software project site,
+domain,cactuscode.org,Cactus,Software project site,
+domain,cvxr.com,CVX,Software project site,
+domain,mosek.com,MOSEK,Software project site,commercial solver
+domain,mathworks.com,MathWorks,Software project site,commercial
+domain,comsol.com,COMSOL,Software project site,commercial
+domain,wolfram.com,Wolfram,Software project site,commercial
+domain,microsoft.com,Microsoft,Company / vendor site,
+domain,nvidia.com,NVIDIA,Company / vendor site,
+domain,intel.com,Intel,Company / vendor site,
+domain,ibm.com,IBM,Company / vendor site,
+domain,amazon.com,Amazon / AWS,Company / vendor site,
+domain,openai.com,OpenAI,Company / vendor site,
+domain,facebook.com,Meta,Company / vendor site,
+domain,android.com,Android,Company / vendor site,
+domain,docker.com,Docker,Company / vendor site,
+domain,google.com,Google,Company / vendor site,other google.com hosts
+domain,baidu.com,Baidu,Company / vendor site,
+domain,arxiv.org,arXiv,Literature & scholarly service,
+host,xxx.lanl.gov,arXiv (old mirror),Literature & scholarly service,
+host,adsabs.harvard.edu,NASA ADS,Literature & scholarly service,
+host,ui.adsabs.harvard.edu,NASA ADS,Literature & scholarly service,
+host,cds.cern.ch,CERN Document Server,Literature & scholarly service,
+host,cdsweb.cern.ch,CERN Document Server,Literature & scholarly service,
+host,hal.inria.fr,HAL,Literature & scholarly service,
+domain,semanticscholar.org,Semantic Scholar,Literature & scholarly service,
+domain,sciencedirect.com,Elsevier,Literature & scholarly service,
+domain,nature.com,Nature,Literature & scholarly service,
+domain,aps.org,American Physical Society,Literature & scholarly service,
+domain,acm.org,ACM,Literature & scholarly service,
+domain,ieee.org,IEEE,Literature & scholarly service,
+domain,jstor.org,JSTOR,Literature & scholarly service,
+domain,aclanthology.org,ACL Anthology,Literature & scholarly service,
+domain,aclweb.org,ACL Anthology,Literature & scholarly service,
+domain,neurips.cc,NeurIPS proceedings,Literature & scholarly service,
+domain,openreview.net,OpenReview,Literature & scholarly service,
+domain,jmlr.org,JMLR,Literature & scholarly service,
+domain,jstatsoft.org,Journal of Statistical Software,Literature & scholarly service,software paper
+domain,paperpile.com,Paperpile,Literature & scholarly service,reference manager links
+domain,zotero.org,Zotero,Literature & scholarly service,reference manager links
+domain,handle.net,Handle,Unresolved pointer,persistent identifier; target unknown
+domain,wikipedia.org,Wikipedia,Web platform & media,
+domain,youtube.com,YouTube,Web platform & media,
+domain,youtu.be,YouTube,Web platform & media,YouTube short link
+domain,twitter.com,Twitter / X,Web platform & media,
+domain,reddit.com,Reddit,Web platform & media,
+domain,medium.com,Medium,Web platform & media,
+domain,stackoverflow.com,Stack Overflow,Web platform & media,
+domain,nytimes.com,New York Times,Web platform & media,
+domain,yelp.com,Yelp,Web platform & media,
+domain,imdb.com,IMDb,Web platform & media,
+domain,etherscan.io,Etherscan,Web platform & media,blockchain explorer
+domain,yahoo.com,Yahoo,Web platform & media,
+domain,w3.org,W3C,Web platform & media,
+domain,archive.org,Internet Archive,Web archive,
+domain,bit.ly,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,tinyurl.com,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,goo.gl,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,t.co,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,ow.ly,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,tiny.cc,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,is.gd,URL shortener,Unresolved pointer,resolve via crawl final URL
+domain,mpg.de,Max Planck Society,Institutional,research institute
+domain,inaf.it,INAF,Institutional,research institute
+domain,astro.it,Italian astronomy institutes,Institutional,research institute
+domain,obspm.fr,Paris Observatory,Institutional,research institute
+domain,iap.fr,IAP Paris,Institutional,research institute
+domain,cea.fr,CEA,Institutional,research institute
+domain,lam.fr,LAM Marseille,Institutional,research institute
+domain,omp.eu,OMP / IRAP,Institutional,research institute
+domain,in2p3.fr,IN2P3,Institutional,research institute
+domain,infn.it,INFN,Institutional,research institute
+domain,desy.de,DESY,Institutional,research institute
+domain,inria.fr,Inria,Institutional,research institute
+domain,cern.ch,CERN,Institutional,research institute (other CERN hosts)
+domain,ligo.org,LIGO,Institutional,collaboration site (other LIGO hosts)
+domain,csiro.au,CSIRO,Institutional,research institute (other CSIRO hosts)
+domain,iac.es,IAC,Institutional,research institute
+domain,inta-csic.es,INTA-CSIC,Institutional,research institute
+domain,u-psud.fr,Université Paris-Sud,Institutional,university
+domain,univ-lyon1.fr,Université Lyon 1,Institutional,university
+domain,ethz.ch,ETH Zurich,Institutional,university
+domain,epfl.ch,EPFL,Institutional,university
+domain,unige.ch,University of Geneva,Institutional,university
+domain,kuleuven.be,KU Leuven,Institutional,university
+domain,tum.de,TU Munich,Institutional,university
+domain,rwth-aachen.de,RWTH Aachen,Institutional,university
+domain,uni-heidelberg.de,Heidelberg University,Institutional,university
+domain,uni-freiburg.de,University of Freiburg,Institutional,university
+domain,uni-kl.de,TU Kaiserslautern,Institutional,university
+domain,uni-koblenz.de,University of Koblenz,Institutional,university
+domain,uni-lj.si,University of Ljubljana,Institutional,university
+domain,unipi.it,University of Pisa,Institutional,university
+domain,leidenuniv.nl,Leiden University,Institutional,university
+domain,uu.se,Uppsala University,Institutional,university
+domain,lu.se,Lund University,Institutional,university
+domain,au.dk,Aarhus University,Institutional,university
+domain,dtu.dk,DTU,Institutional,university
+domain,msu.ru,Moscow State University,Institutional,university
+domain,astro.cz,Czech astronomy institutes,Institutional,research institute
+domain,ehu.es,University of the Basque Country,Institutional,university
+domain,utoronto.ca,University of Toronto,Institutional,university
+domain,ubc.ca,University of British Columbia,Institutional,university
+domain,sfu.ca,Simon Fraser University,Institutional,university
+domain,mcgill.ca,McGill University,Institutional,university
+domain,mcmaster.ca,McMaster University,Institutional,university
+domain,uwaterloo.ca,University of Waterloo,Institutional,university
+domain,europa.eu,European Union,Government & national lab,
+domain,who.int,WHO,Government & national lab,
+domain,steck.us,steck.us (personal),Other website,personal page (alkali D-line data)
+domain,leydesdorff.net,leydesdorff.net (personal),Other website,personal page
+domain,keithito.com,keithito.com (LJ Speech),Other website,personal page hosting a dataset

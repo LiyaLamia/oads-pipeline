@@ -1,0 +1,75 @@
+# OADS settings. Edit this file, then run:  python run_oads.py
+# Paths are relative to this file unless absolute.
+
+scripts_dir: scripts            # copy of your scripts folder (common.py, map files, 12_discipline_mapping.py), unchanged
+out_dir: pipeline_out            # all stage outputs go here
+
+# One entry per corpus. Each format points to a folder of <year>_predictions.csv files
+# (columns: paper_id, url, location, pred_label_name; extra columns are kept if listed below).
+# A format whose folder does not exist yet is skipped with a note, so you can add MD later.
+corpora:
+  arxiv:
+    formats:
+      xml: ../xml-classification
+      md: ../md-classification
+      # text: ../text-classification   # not wired into the analysis yet (see README)
+    file_pattern: "*_predictions.csv"
+
+# Columns kept from the prediction files when present (sentences are needed for hand labels).
+keep_columns: [publication_year, target_sentence, preceding_sentence, trailing_sentence]
+
+# ---- S3: merge formats ----
+# best_single : keep only the first format in format_priority that has the paper
+# union       : a document-URL pair counts if any format found it
+# union_valid : union, but a pair found in only one format is dropped when its URL was heavily
+#               repaired (any flag in suspect_flags) - the rule we expect to choose on gold data
+# agreement   : a pair counts only if all formats that have the paper found it
+merge_rule: union_valid
+format_priority: [xml, md]       # class of a merged pair comes from the first format here
+                                 # (set it to the format measured better on hand labels)
+suspect_flags: [space_inside, split_concat]
+truncated_prefix_merge: true     # in one paper, key A (one format) that is a prefix of key B
+                                 # (other format) is merged into B; A must have a path
+
+# ---- S4: class resolution across papers ----
+type_vote:
+  accuracy: 0.90                 # EnSU's measured type accuracy (a); update after hand labels
+  alpha: 0.01                    # Benjamini-Hochberg false discovery rate for the flag
+  author_provided_many: 5        # flag author-provided URLs found in at least this many papers
+  tie_min_papers: 3              # flag a tie between OADS types only with at least this many OADS predictions
+  oads_check_pct: 10             # needs_check when the majority is General URL but at least this % of papers
+                                 # (and 2+) predict OADS
+  oads_thresholds: [0, 5, 10, 20, 50]   # rule B: report OADS-URLs at these percentages of papers predicting
+                                        # OADS (0 = at least one paper); not decided yet, set from hand labels
+
+# ---- regression check ----
+# The XML-only path must reproduce the numbers already reported (clean mode: boilerplate rows dropped,
+# as with OADS_CLEAN=1). Leave a value empty to skip it.
+regression:
+  corpus: arxiv
+  format: xml
+  expected:
+    papers: 884896
+    urls: 4704543
+    unique_urls: 3117963
+    oads_urls: 612621
+
+# Quick test: read only the first N rows of each file (0 = all rows)
+sample_rows: 0
+
+# ---- discipline mapping (your scripts/12_discipline_mapping.py) ----
+metadata:
+  arxiv_snapshot: ../arxiv.zip   # Kaggle "arXiv Dataset" zip (or the unzipped arxiv-metadata-oai-snapshot.json)
+  mailto: "lamia.salsabil3654@gmail.com"                     # your email (arXiv API User-Agent, OpenAlex polite pool)
+  openalex: false                # true = also run the OpenAlex lookup. The API key is read from the
+                                 # environment variable OPENALEX_API_KEY; never write it in this file.
+
+# ---- comparison with Escamilla et al. (2023) (step "compare") ----
+compare:
+  emily_hosts: analysis/escamilla_inputs/emily_hosts.csv   # her published hostname file (github.com/elescamilla/Extract-URLs,
+                                                           # classifier_results/count_oads_non_ghp_hostnames.csv)
+  emily_figures: analysis/escamilla_inputs                 # her Figures 2 to 5, cropped from the paper, for the slides
+  deck_file: oads_vs_escamilla_2023.pptx
+
+# ---- slides ----
+deck_file: oads_findings_MD_XML_merged.pptx   # written next to this file; needs Node.js + pptxgenjs (see README)

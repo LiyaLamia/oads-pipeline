@@ -1,0 +1,163 @@
+category,category_name,archive,archive_name,group
+cs.AI,Artificial Intelligence,cs,Computer Science,Computer Science
+cs.AR,Hardware Architecture,cs,Computer Science,Computer Science
+cs.CC,Computational Complexity,cs,Computer Science,Computer Science
+cs.CE,"Computational Engineering, Finance, and Science",cs,Computer Science,Computer Science
+cs.CG,Computational Geometry,cs,Computer Science,Computer Science
+cs.CL,Computation and Language,cs,Computer Science,Computer Science
+cs.CR,Cryptography and Security,cs,Computer Science,Computer Science
+cs.CV,Computer Vision and Pattern Recognition,cs,Computer Science,Computer Science
+cs.CY,Computers and Society,cs,Computer Science,Computer Science
+cs.DB,Databases,cs,Computer Science,Computer Science
+cs.DC,"Distributed, Parallel, and Cluster Computing",cs,Computer Science,Computer Science
+cs.DL,Digital Libraries,cs,Computer Science,Computer Science
+cs.DM,Discrete Mathematics,cs,Computer Science,Computer Science
+cs.DS,Data Structures and Algorithms,cs,Computer Science,Computer Science
+cs.ET,Emerging Technologies,cs,Computer Science,Computer Science
+cs.FL,Formal Languages and Automata Theory,cs,Computer Science,Computer Science
+cs.GL,General Literature,cs,Computer Science,Computer Science
+cs.GR,Graphics,cs,Computer Science,Computer Science
+cs.GT,Computer Science and Game Theory,cs,Computer Science,Computer Science
+cs.HC,Human-Computer Interaction,cs,Computer Science,Computer Science
+cs.IR,Information Retrieval,cs,Computer Science,Computer Science
+cs.IT,Information Theory,cs,Computer Science,Computer Science
+cs.LG,Machine Learning,cs,Computer Science,Computer Science
+cs.LO,Logic in Computer Science,cs,Computer Science,Computer Science
+cs.MA,Multiagent Systems,cs,Computer Science,Computer Science
+cs.MM,Multimedia,cs,Computer Science,Computer Science
+cs.MS,Mathematical Software,cs,Computer Science,Computer Science
+cs.NA,Numerical Analysis,cs,Computer Science,Computer Science
+cs.NE,Neural and Evolutionary Computing,cs,Computer Science,Computer Science
+cs.NI,Networking and Internet Architecture,cs,Computer Science,Computer Science
+cs.OH,Other Computer Science,cs,Computer Science,Computer Science
+cs.OS,Operating Systems,cs,Computer Science,Computer Science
+cs.PF,Performance,cs,Computer Science,Computer Science
+cs.PL,Programming Languages,cs,Computer Science,Computer Science
+cs.RO,Robotics,cs,Computer Science,Computer Science
+cs.SC,Symbolic Computation,cs,Computer Science,Computer Science
+cs.SD,Sound,cs,Computer Science,Computer Science
+cs.SE,Software Engineering,cs,Computer Science,Computer Science
+cs.SI,Social and Information Networks,cs,Computer Science,Computer Science
+cs.SY,Systems and Control,cs,Computer Science,Computer Science
+econ.EM,Econometrics,econ,Economics,Economics
+econ.GN,General Economics,econ,Economics,Economics
+econ.TH,Theoretical Economics,econ,Economics,Economics
+eess.AS,Audio and Speech Processing,eess,Electrical Engineering and Systems Science,Electrical Engineering and Systems Science
+eess.IV,Image and Video Processing,eess,Electrical Engineering and Systems Science,Electrical Engineering and Systems Science
+eess.SP,Signal Processing,eess,Electrical Engineering and Systems Science,Electrical Engineering and Systems Science
+eess.SY,Systems and Control,eess,Electrical Engineering and Systems Science,Electrical Engineering and Systems Science
+math.AC,Commutative Algebra,math,Mathematics,Mathematics
+math.AG,Algebraic Geometry,math,Mathematics,Mathematics
+math.AP,Analysis of PDEs,math,Mathematics,Mathematics
+math.AT,Algebraic Topology,math,Mathematics,Mathematics
+math.CA,Classical Analysis and ODEs,math,Mathematics,Mathematics
+math.CO,Combinatorics,math,Mathematics,Mathematics
+math.CT,Category Theory,math,Mathematics,Mathematics
+math.CV,Complex Variables,math,Mathematics,Mathematics
+math.DG,Differential Geometry,math,Mathematics,Mathematics
+math.DS,Dynamical Systems,math,Mathematics,Mathematics
+math.FA,Functional Analysis,math,Mathematics,Mathematics
+math.GM,General Mathematics,math,Mathematics,Mathematics
+math.GN,General Topology,math,Mathematics,Mathematics
+math.GR,Group Theory,math,Mathematics,Mathematics
+math.GT,Geometric Topology,math,Mathematics,Mathematics
+math.HO,History and Overview,math,Mathematics,Mathematics
+math.IT,Information Theory,math,Mathematics,Mathematics
+math.KT,K-Theory and Homology,math,Mathematics,Mathematics
+math.LO,Logic,math,Mathematics,Mathematics
+math.MG,Metric Geometry,math,Mathematics,Mathematics
+math.MP,Mathematical Physics,math,Mathematics,Mathematics
+math.NA,Numerical Analysis,math,Mathematics,Mathematics
+math.NT,Number Theory,math,Mathematics,Mathematics
+math.OA,Operator Algebras,math,Mathematics,Mathematics
+math.OC,Optimization and Control,math,Mathematics,Mathematics
+math.PR,Probability,math,Mathematics,Mathematics
+math.QA,Quantum Algebra,math,Mathematics,Mathematics
+math.RA,Rings and Algebras,math,Mathematics,Mathematics
+math.RT,Representation Theory,math,Mathematics,Mathematics
+math.SG,Symplectic Geometry,math,Mathematics,Mathematics
+math.SP,Spectral Theory,math,Mathematics,Mathematics
+math.ST,Statistics Theory,math,Mathematics,Mathematics
+astro-ph.CO,Cosmology and Nongalactic Astrophysics,astro-ph,Astrophysics,Physics
+astro-ph.EP,Earth and Planetary Astrophysics,astro-ph,Astrophysics,Physics
+astro-ph.GA,Astrophysics of Galaxies,astro-ph,Astrophysics,Physics
+astro-ph.HE,High Energy Astrophysical Phenomena,astro-ph,Astrophysics,Physics
+astro-ph.IM,Instrumentation and Methods for Astrophysics,astro-ph,Astrophysics,Physics
+astro-ph.SR,Solar and Stellar Astrophysics,astro-ph,Astrophysics,Physics
+cond-mat.dis-nn,Disordered Systems and Neural Networks,cond-mat,Condensed Matter,Physics
+cond-mat.mes-hall,Mesoscale and Nanoscale Physics,cond-mat,Condensed Matter,Physics
+cond-mat.mtrl-sci,Materials Science,cond-mat,Condensed Matter,Physics
+cond-mat.other,Other Condensed Matter,cond-mat,Condensed Matter,Physics
+cond-mat.quant-gas,Quantum Gases,cond-mat,Condensed Matter,Physics
+cond-mat.soft,Soft Condensed Matter,cond-mat,Condensed Matter,Physics
+cond-mat.stat-mech,Statistical Mechanics,cond-mat,Condensed Matter,Physics
+cond-mat.str-el,Strongly Correlated Electrons,cond-mat,Condensed Matter,Physics
+cond-mat.supr-con,Superconductivity,cond-mat,Condensed Matter,Physics
+gr-qc,General Relativity and Quantum Cosmology,gr-qc,General Relativity and Quantum Cosmology,Physics
+hep-ex,High Energy Physics - Experiment,hep-ex,High Energy Physics - Experiment,Physics
+hep-lat,High Energy Physics - Lattice,hep-lat,High Energy Physics - Lattice,Physics
+hep-ph,High Energy Physics - Phenomenology,hep-ph,High Energy Physics - Phenomenology,Physics
+hep-th,High Energy Physics - Theory,hep-th,High Energy Physics - Theory,Physics
+math-ph,Mathematical Physics,math-ph,Mathematical Physics,Physics
+nlin.AO,Adaptation and Self-Organizing Systems,nlin,Nonlinear Sciences,Physics
+nlin.CD,Chaotic Dynamics,nlin,Nonlinear Sciences,Physics
+nlin.CG,Cellular Automata and Lattice Gases,nlin,Nonlinear Sciences,Physics
+nlin.PS,Pattern Formation and Solitons,nlin,Nonlinear Sciences,Physics
+nlin.SI,Exactly Solvable and Integrable Systems,nlin,Nonlinear Sciences,Physics
+nucl-ex,Nuclear Experiment,nucl-ex,Nuclear Experiment,Physics
+nucl-th,Nuclear Theory,nucl-th,Nuclear Theory,Physics
+physics.acc-ph,Accelerator Physics,physics,Physics (other),Physics
+physics.ao-ph,Atmospheric and Oceanic Physics,physics,Physics (other),Physics
+physics.app-ph,Applied Physics,physics,Physics (other),Physics
+physics.atm-clus,Atomic and Molecular Clusters,physics,Physics (other),Physics
+physics.atom-ph,Atomic Physics,physics,Physics (other),Physics
+physics.bio-ph,Biological Physics,physics,Physics (other),Physics
+physics.chem-ph,Chemical Physics,physics,Physics (other),Physics
+physics.class-ph,Classical Physics,physics,Physics (other),Physics
+physics.comp-ph,Computational Physics,physics,Physics (other),Physics
+physics.data-an,"Data Analysis, Statistics and Probability",physics,Physics (other),Physics
+physics.ed-ph,Physics Education,physics,Physics (other),Physics
+physics.flu-dyn,Fluid Dynamics,physics,Physics (other),Physics
+physics.gen-ph,General Physics,physics,Physics (other),Physics
+physics.geo-ph,Geophysics,physics,Physics (other),Physics
+physics.hist-ph,History and Philosophy of Physics,physics,Physics (other),Physics
+physics.ins-det,Instrumentation and Detectors,physics,Physics (other),Physics
+physics.med-ph,Medical Physics,physics,Physics (other),Physics
+physics.optics,Optics,physics,Physics (other),Physics
+physics.plasm-ph,Plasma Physics,physics,Physics (other),Physics
+physics.pop-ph,Popular Physics,physics,Physics (other),Physics
+physics.soc-ph,Physics and Society,physics,Physics (other),Physics
+physics.space-ph,Space Physics,physics,Physics (other),Physics
+quant-ph,Quantum Physics,quant-ph,Quantum Physics,Physics
+q-bio.BM,Biomolecules,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.CB,Cell Behavior,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.GN,Genomics,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.MN,Molecular Networks,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.NC,Neurons and Cognition,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.OT,Other Quantitative Biology,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.PE,Populations and Evolution,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.QM,Quantitative Methods,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.SC,Subcellular Processes,q-bio,Quantitative Biology,Quantitative Biology
+q-bio.TO,Tissues and Organs,q-bio,Quantitative Biology,Quantitative Biology
+q-fin.CP,Computational Finance,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.EC,Economics,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.GN,General Finance,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.MF,Mathematical Finance,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.PM,Portfolio Management,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.PR,Pricing of Securities,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.RM,Risk Management,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.ST,Statistical Finance,q-fin,Quantitative Finance,Quantitative Finance
+q-fin.TR,Trading and Market Microstructure,q-fin,Quantitative Finance,Quantitative Finance
+stat.AP,Applications,stat,Statistics,Statistics
+stat.CO,Computation,stat,Statistics,Statistics
+stat.ME,Methodology,stat,Statistics,Statistics
+stat.ML,Machine Learning,stat,Statistics,Statistics
+stat.OT,Other Statistics,stat,Statistics,Statistics
+stat.TH,Statistics Theory,stat,Statistics,Statistics
+astro-ph,Astrophysics (before 2009 subdivision),astro-ph,Astrophysics,Physics
+cond-mat,Condensed Matter (no subcategory),cond-mat,Condensed Matter,Physics
+physics,Physics (no subcategory),physics,Physics (other),Physics
+math,Mathematics (no subcategory),math,Mathematics,Mathematics
+cs,Computer Science (no subcategory),cs,Computer Science,Computer Science
+q-bio,Quantitative Biology (no subcategory),q-bio,Quantitative Biology,Quantitative Biology
+nlin,Nonlinear Sciences (no subcategory),nlin,Nonlinear Sciences,Physics

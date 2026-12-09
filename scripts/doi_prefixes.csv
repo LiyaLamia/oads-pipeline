@@ -1,0 +1,150 @@
+prefix,service,service_type,note
+10.5281,Zenodo,Research data repository,
+10.6084,Figshare,Research data repository,
+10.5061,Dryad,Research data repository,
+10.17605,OSF,Research data repository,
+10.7910,Harvard Dataverse,Research data repository,
+10.17632,Mendeley Data,Research data repository,
+10.1594,PANGAEA,Research data repository,
+10.4121,4TU.ResearchData,Research data repository,
+10.17863,Apollo (Cambridge repository),Research data repository,institutional repository
+10.5258,University of Southampton repository,Research data repository,institutional repository
+10.7488,Edinburgh DataShare,Research data repository,institutional repository
+10.25919,CSIRO Data Access Portal,Research data repository,institutional repository
+10.17909,MAST (STScI),Data archive & facility,
+10.7937,The Cancer Imaging Archive,Data archive & facility,
+10.18434,NIST data,Data archive & facility,
+10.24432,UCI Machine Learning Repository,Data archive & facility,
+10.17182,HEPData,Data archive & facility,
+10.17172,NOMAD,Data archive & facility,
+10.13026,PhysioNet,Data archive & facility,
+10.21227,IEEE DataPort,Data archive & facility,
+10.25663,brainlife.io,Research data repository,shared analysis apps and data
+10.48550,arXiv,Literature & scholarly service,preprint server
+10.21105,Journal of Open Source Software,Literature & scholarly service,software paper
+10.18637,Journal of Statistical Software,Literature & scholarly service,software paper
+10.1145,ACM,Literature & scholarly service,publisher
+10.1016,Elsevier,Literature & scholarly service,publisher
+10.1007,Springer,Literature & scholarly service,publisher
+10.1109,IEEE,Literature & scholarly service,publisher
+10.1038,Nature,Literature & scholarly service,publisher
+10.1093,Oxford University Press,Literature & scholarly service,publisher
+10.1002,Wiley,Literature & scholarly service,publisher
+10.1111,Wiley,Literature & scholarly service,publisher
+10.1103,American Physical Society,Literature & scholarly service,publisher
+10.1088,IOP Publishing,Literature & scholarly service,publisher
+10.1214,Institute of Mathematical Statistics,Literature & scholarly service,publisher
+10.3390,MDPI,Literature & scholarly service,publisher
+10.1021,American Chemical Society,Literature & scholarly service,publisher
+10.1080,Taylor & Francis,Literature & scholarly service,publisher
+10.1063,AIP Publishing,Literature & scholarly service,publisher
+10.1371,PLOS,Literature & scholarly service,publisher
+10.18653,ACL Anthology,Literature & scholarly service,publisher
+10.1140,EPJ (Springer),Literature & scholarly service,publisher
+10.1051,EDP Sciences,Literature & scholarly service,publisher
+10.3847,AAS Journals,Literature & scholarly service,publisher
+10.1086,University of Chicago Press,Literature & scholarly service,publisher
+10.1126,Science (AAAS),Literature & scholarly service,publisher
+10.1073,PNAS,Literature & scholarly service,publisher
+10.5194,Copernicus Publications,Literature & scholarly service,publisher
+10.1137,SIAM,Literature & scholarly service,publisher
+10.1017,Cambridge University Press,Literature & scholarly service,publisher
+10.1177,SAGE,Literature & scholarly service,publisher
+10.1029,AGU (Wiley),Literature & scholarly service,publisher
+10.1039,Royal Society of Chemistry,Literature & scholarly service,publisher
+10.1142,World Scientific,Literature & scholarly service,publisher
+10.1186,BMC (Springer Nature),Literature & scholarly service,publisher
+10.1364,Optica (OSA),Literature & scholarly service,publisher
+10.1090,American Mathematical Society,Literature & scholarly service,publisher
+10.3389,Frontiers,Literature & scholarly service,publisher
+10.1117,SPIE,Literature & scholarly service,publisher
+10.1146,Annual Reviews,Literature & scholarly service,publisher
+10.1023,Springer (Kluwer),Literature & scholarly service,publisher
+10.1175,American Meteorological Society,Literature & scholarly service,publisher
+10.1006,Elsevier (Academic Press),Literature & scholarly service,publisher
+10.1098,Royal Society,Literature & scholarly service,publisher
+10.1515,De Gruyter,Literature & scholarly service,publisher
+10.1155,Hindawi,Literature & scholarly service,publisher
+10.2514,AIAA,Literature & scholarly service,publisher
+10.1162,MIT Press,Literature & scholarly service,publisher
+10.1287,INFORMS,Literature & scholarly service,publisher
+10.1037,American Psychological Association,Literature & scholarly service,publisher
+10.1143,Oxford University Press (PTP),Literature & scholarly service,publisher
+10.1108,Emerald,Literature & scholarly service,publisher
+10.1134,Pleiades,Literature & scholarly service,publisher
+10.4230,Dagstuhl (LIPIcs),Literature & scholarly service,publisher
+10.1115,ASME,Literature & scholarly service,publisher
+10.24963,IJCAI,Literature & scholarly service,publisher
+10.1609,AAAI,Literature & scholarly service,publisher
+10.1112,London Mathematical Society,Literature & scholarly service,publisher
+10.1119,AAPT (AIP),Literature & scholarly service,publisher
+10.14778,VLDB Endowment,Literature & scholarly service,publisher
+10.3233,IOS Press,Literature & scholarly service,publisher
+10.1107,IUCr,Literature & scholarly service,publisher
+10.21437,ISCA,Literature & scholarly service,publisher
+10.1209,EPL,Literature & scholarly service,publisher
+10.1136,BMJ,Literature & scholarly service,publisher
+10.1061,ASCE,Literature & scholarly service,publisher
+10.1097,Lippincott Williams & Wilkins,Literature & scholarly service,publisher
+10.3934,AIMS,Literature & scholarly service,publisher
+10.1046,Wiley (Blackwell),Literature & scholarly service,publisher
+10.1201,CRC Press (Taylor & Francis),Literature & scholarly service,publisher
+10.1001,JAMA Network,Literature & scholarly service,publisher
+10.1089,Mary Ann Liebert,Literature & scholarly service,publisher
+10.1121,Acoustical Society of America,Literature & scholarly service,publisher
+10.23919,IEEE,Literature & scholarly service,publisher
+10.1152,American Physiological Society,Literature & scholarly service,publisher
+10.1049,IET,Literature & scholarly service,publisher
+10.1149,Electrochemical Society,Literature & scholarly service,publisher
+10.7566,Physical Society of Japan,Literature & scholarly service,publisher
+10.1215,Duke University Press,Literature & scholarly service,publisher
+10.2140,Mathematical Sciences Publishers,Literature & scholarly service,publisher
+10.1523,Society for Neuroscience,Literature & scholarly service,publisher
+10.2196,JMIR Publications,Literature & scholarly service,publisher
+10.4171,EMS Press,Literature & scholarly service,publisher
+10.1057,Palgrave Macmillan (Springer Nature),Literature & scholarly service,publisher
+10.1198,American Statistical Association (Taylor & Francis),Literature & scholarly service,publisher
+10.1257,American Economic Association,Literature & scholarly service,publisher
+10.1557,Materials Research Society,Literature & scholarly service,publisher
+10.22331,Quantum,Literature & scholarly service,publisher
+10.1116,AVS (AIP),Literature & scholarly service,publisher
+10.4204,EPTCS,Literature & scholarly service,publisher
+10.2118,Society of Petroleum Engineers,Literature & scholarly service,publisher
+10.1561,now publishers,Literature & scholarly service,publisher
+10.7554,eLife,Literature & scholarly service,publisher
+10.1190,Society of Exploration Geophysicists,Literature & scholarly service,publisher
+10.1056,NEJM Group,Literature & scholarly service,publisher
+10.1139,Canadian Science Publishing,Literature & scholarly service,publisher
+10.2478,Sciendo (De Gruyter),Literature & scholarly service,publisher
+10.1207,Taylor & Francis (Erlbaum),Literature & scholarly service,publisher
+10.4236,SCIRP,Literature & scholarly service,publisher
+10.3150,Bernoulli Society,Literature & scholarly service,publisher
+10.1128,American Society for Microbiology,Literature & scholarly service,publisher
+10.1504,Inderscience,Literature & scholarly service,publisher
+10.4324,Routledge (Taylor & Francis),Literature & scholarly service,publisher
+10.4018,IGI Global,Literature & scholarly service,publisher
+10.5772,IntechOpen,Literature & scholarly service,publisher
+10.4007,Annals of Mathematics,Literature & scholarly service,publisher
+10.1161,American Heart Association,Literature & scholarly service,publisher
+10.7717,PeerJ,Literature & scholarly service,publisher
+10.1148,RSNA,Literature & scholarly service,publisher
+10.1118,AAPM (Wiley),Literature & scholarly service,publisher
+10.18429,JACoW,Literature & scholarly service,publisher
+10.2312,Eurographics,Literature & scholarly service,publisher
+10.4064,Institute of Mathematics PAN,Literature & scholarly service,publisher
+10.5802,Centre Mersenne,Literature & scholarly service,publisher
+10.4271,Mathematical Sciences Publishers (G&T),Literature & scholarly service,publisher
+10.3109,Informa (Taylor & Francis),Literature & scholarly service,publisher
+10.1787,OECD Publishing,Literature & scholarly service,publisher
+10.1353,Project MUSE,Literature & scholarly service,publisher
+10.1179,Maney (Taylor & Francis),Literature & scholarly service,publisher
+10.1242,Company of Biologists,Literature & scholarly service,publisher
+10.1590,SciELO,Literature & scholarly service,publisher
+10.1101,Cold Spring Harbor (bioRxiv/medRxiv),Literature & scholarly service,preprint server
+10.2139,SSRN,Literature & scholarly service,preprint server
+10.21203,Research Square,Literature & scholarly service,preprint server
+10.13140,ResearchGate,Literature & scholarly service,preprint server
+10.20944,Preprints.org,Literature & scholarly service,preprint server
+10.36227,TechRxiv,Literature & scholarly service,preprint server
+10.26434,ChemRxiv,Literature & scholarly service,preprint server
+10.31219,OSF Preprints,Literature & scholarly service,preprint server

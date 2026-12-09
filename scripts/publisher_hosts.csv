@@ -1,0 +1,167 @@
+domain,publisher,group,source
+wiley.com,Wiley,publisher,Nishikawa-Pacher 2022 top-100
+springer.com,Springer Nature,publisher,Nishikawa-Pacher 2022 top-100
+springerlink.com,Springer Nature,publisher,Nishikawa-Pacher 2022 top-100
+springeropen.com,Springer Nature,publisher,Nishikawa-Pacher 2022 top-100
+biomedcentral.com,Springer Nature (BMC),publisher,Nishikawa-Pacher 2022 top-100
+nature.com,Springer Nature,publisher,Nishikawa-Pacher 2022 top-100
+tandfonline.com,Taylor & Francis,publisher,Nishikawa-Pacher 2022 top-100
+taylorfrancis.com,Taylor & Francis,publisher,Nishikawa-Pacher 2022 top-100
+routledge.com,Taylor & Francis,publisher,Nishikawa-Pacher 2022 top-100
+crcpress.com,Taylor & Francis,publisher,Nishikawa-Pacher 2022 top-100
+elsevier.com,Elsevier,publisher,Nishikawa-Pacher 2022 top-100
+sciencedirect.com,Elsevier,publisher,Nishikawa-Pacher 2022 top-100
+cell.com,Elsevier (Cell Press),publisher,Nishikawa-Pacher 2022 top-100
+thelancet.com,Elsevier (Lancet),publisher,Nishikawa-Pacher 2022 top-100
+sagepub.com,SAGE,publisher,Nishikawa-Pacher 2022 top-100
+degruyter.com,De Gruyter,publisher,Nishikawa-Pacher 2022 top-100
+oup.com,Oxford University Press,publisher,Nishikawa-Pacher 2022 top-100
+oxfordjournals.org,Oxford University Press,publisher,Nishikawa-Pacher 2022 top-100
+cambridge.org,Cambridge University Press,publisher,Nishikawa-Pacher 2022 top-100
+inderscience.com,Inderscience,publisher,Nishikawa-Pacher 2022 top-100
+inderscienceonline.com,Inderscience,publisher,Nishikawa-Pacher 2022 top-100
+brill.com,Brill,publisher,Nishikawa-Pacher 2022 top-100
+thieme-connect.com,Thieme,publisher,Nishikawa-Pacher 2022 top-100
+thieme-connect.de,Thieme,publisher,Nishikawa-Pacher 2022 top-100
+emerald.com,Emerald,publisher,Nishikawa-Pacher 2022 top-100
+emeraldinsight.com,Emerald,publisher,Nishikawa-Pacher 2022 top-100
+mdpi.com,MDPI,publisher,Nishikawa-Pacher 2022 top-100
+lww.com,Lippincott Williams & Wilkins,publisher,Nishikawa-Pacher 2022 top-100
+ieeexplore.ieee.org,IEEE,publisher,Nishikawa-Pacher 2022 top-100
+ieeecomputersociety.org,IEEE,publisher,Nishikawa-Pacher 2022 top-100
+computer.org,IEEE Computer Society,publisher,Nishikawa-Pacher 2022 top-100
+hindawi.com,Hindawi,publisher,Nishikawa-Pacher 2022 top-100
+igi-global.com,IGI Global,publisher,Nishikawa-Pacher 2022 top-100
+worldscientific.com,World Scientific,publisher,Nishikawa-Pacher 2022 top-100
+benthamscience.com,Bentham,publisher,Nishikawa-Pacher 2022 top-100
+frontiersin.org,Frontiers,publisher,Nishikawa-Pacher 2022 top-100
+scirp.org,SCIRP,publisher,Nishikawa-Pacher 2022 top-100
+karger.com,Karger,publisher,Nishikawa-Pacher 2022 top-100
+iop.org,IOP Publishing,publisher,Nishikawa-Pacher 2022 top-100
+liebertpub.com,Mary Ann Liebert,publisher,Nishikawa-Pacher 2022 top-100
+press.jhu.edu,Johns Hopkins University Press,publisher,Nishikawa-Pacher 2022 top-100
+muse.jhu.edu,Project MUSE (Johns Hopkins),publisher,Nishikawa-Pacher 2022 top-100
+apa.org,American Psychological Association,publisher,Nishikawa-Pacher 2022 top-100
+journals.uchicago.edu,University of Chicago Press,publisher,Nishikawa-Pacher 2022 top-100
+ubiquitypress.com,Ubiquity Press,publisher,Nishikawa-Pacher 2022 top-100
+benjamins.com,John Benjamins,publisher,Nishikawa-Pacher 2022 top-100
+dovepress.com,Dove Medical Press,publisher,Nishikawa-Pacher 2022 top-100
+iospress.com,IOS Press,publisher,Nishikawa-Pacher 2022 top-100
+iospress.nl,IOS Press,publisher,Nishikawa-Pacher 2022 top-100
+pleiades.online,Pleiades,publisher,Nishikawa-Pacher 2022 top-100
+schweizerbart.de,Schweizerbart,publisher,Nishikawa-Pacher 2022 top-100
+aps.org,American Physical Society,publisher,STEM society publisher
+aip.org,AIP Publishing,publisher,STEM society publisher
+scitation.org,AIP Publishing,publisher,STEM society publisher
+acs.org,American Chemical Society,publisher,STEM society publisher
+rsc.org,Royal Society of Chemistry,publisher,STEM society publisher
+royalsocietypublishing.org,Royal Society,publisher,STEM society publisher
+ams.org,American Mathematical Society,publisher,STEM society publisher
+genealogy.ams.org,Mathematics Genealogy Project,preprint or index,database (not a publisher)
+mathscinet.ams.org,MathSciNet,preprint or index,bibliographic index (not a publisher)
+siam.org,SIAM,publisher,STEM society publisher
+ems.press,EMS Press,publisher,STEM society publisher
+ems-ph.org,EMS Press,publisher,STEM society publisher
+msp.org,Mathematical Sciences Publishers,publisher,STEM society publisher
+sciencemag.org,AAAS (Science),publisher,STEM society publisher
+science.org,AAAS (Science),publisher,STEM society publisher
+pnas.org,PNAS,publisher,STEM society publisher
+plos.org,PLOS,publisher,STEM society publisher
+elifesciences.org,eLife,publisher,STEM society publisher
+peerj.com,PeerJ,publisher,STEM society publisher
+copernicus.org,Copernicus Publications,publisher,STEM society publisher
+osa.org,Optica (OSA),publisher,STEM society publisher
+osapublishing.org,Optica (OSA),publisher,STEM society publisher
+optica.org,Optica (OSA),publisher,STEM society publisher
+opticsexpress.org,Optica (OSA),publisher,STEM society publisher
+opticsinfobase.org,Optica (OSA),publisher,STEM society publisher
+spiedigitallibrary.org,SPIE,publisher,STEM society publisher
+spie.org,SPIE,publisher,STEM society publisher
+ametsoc.org,American Meteorological Society,publisher,STEM society publisher
+agu.org,AGU,publisher,STEM society publisher
+aiaa.org,AIAA,publisher,STEM society publisher
+ascelibrary.org,ASCE,publisher,STEM society publisher
+asmedigitalcollection.asme.org,ASME,publisher,STEM society publisher
+iucr.org,IUCr,publisher,STEM society publisher
+edpsciences.org,EDP Sciences,publisher,STEM society publisher
+aanda.org,EDP Sciences (A&A),publisher,STEM society publisher
+epj.org,EPJ (EDP/Springer),publisher,STEM society publisher
+epljournal.org,EPL,publisher,STEM society publisher
+jps.jp,Physical Society of Japan,publisher,STEM society publisher
+ptep-online.com,Progress in Physics,publisher,STEM society publisher
+annualreviews.org,Annual Reviews,publisher,STEM society publisher
+informs.org,INFORMS,publisher,STEM society publisher
+imstat.org,Institute of Mathematical Statistics,publisher,STEM society publisher
+thesai.org,SAI (IJACSA),publisher,found in data ranking
+ijcsi.org,IJCSI,publisher,found in data ranking
+aeaweb.org,American Economic Association,publisher,STEM society publisher
+econometricsociety.org,Econometric Society,publisher,STEM society publisher
+jneurosci.org,Society for Neuroscience,publisher,STEM society publisher
+bmj.com,BMJ,publisher,STEM society publisher
+nejm.org,NEJM Group,publisher,STEM society publisher
+jamanetwork.com,JAMA Network,publisher,STEM society publisher
+mitpressjournals.org,MIT Press,publisher,STEM society publisher
+direct.mit.edu,MIT Press,publisher,STEM society publisher
+cdnsciencepub.com,Canadian Science Publishing,publisher,STEM society publisher
+nrcresearchpress.com,Canadian Science Publishing,publisher,STEM society publisher
+theiet.org,IET,publisher,STEM society publisher
+ecsdl.org,Electrochemical Society,publisher,STEM society publisher
+electrochem.org,Electrochemical Society,publisher,STEM society publisher
+scipost.org,SciPost,publisher,STEM society publisher
+quantum-journal.org,Quantum,publisher,STEM society publisher
+jair.org,JAIR,publisher,STEM society publisher
+jmlr.org,JMLR,publisher,STEM society publisher
+combinatorics.org,Electronic Journal of Combinatorics,publisher,STEM society publisher
+livingreviews.org,Living Reviews (Springer),publisher,STEM society publisher
+projecteuclid.org,Project Euclid (IMS/Duke and others),publisher,STEM society publisher
+mathnet.ru,Steklov Institute journals,publisher,STEM society publisher
+nowpublishers.com,now publishers,publisher,STEM society publisher
+intechopen.com,IntechOpen,publisher,STEM society publisher
+jstatsoft.org,Journal of Statistical Software,publisher,STEM society publisher
+joss.theoj.org,Journal of Open Source Software,publisher,STEM society publisher
+dl.acm.org,ACM,publisher,proceedings publisher
+portal.acm.org,ACM,publisher,proceedings publisher
+cacm.acm.org,ACM,publisher,proceedings publisher
+usenix.org,USENIX,publisher,proceedings publisher
+aaai.org,AAAI,publisher,proceedings publisher
+ijcai.org,IJCAI,publisher,proceedings publisher
+mlr.press,PMLR,publisher,proceedings publisher
+nips.cc,NeurIPS proceedings,publisher,proceedings publisher
+neurips.cc,NeurIPS proceedings,publisher,proceedings publisher
+thecvf.com,CVF Open Access,publisher,proceedings publisher
+aclweb.org,ACL Anthology,publisher,proceedings publisher
+aclanthology.org,ACL Anthology,publisher,proceedings publisher
+vldb.org,VLDB (PVLDB),publisher,proceedings publisher
+ceur-ws.org,CEUR Workshop Proceedings,publisher,proceedings publisher
+isca-speech.org,ISCA,publisher,proceedings publisher
+lrec-conf.org,LREC proceedings,publisher,proceedings publisher
+eptcs.org,EPTCS,publisher,proceedings publisher
+drops.dagstuhl.de,Dagstuhl (LIPIcs),publisher,proceedings publisher
+openreview.net,OpenReview,publisher,proceedings publisher
+arxiv.org,arXiv,preprint or index,preprint server (not a publisher)
+export.arxiv.org,arXiv,preprint or index,preprint server (not a publisher)
+xxx.lanl.gov,arXiv (old mirror),preprint or index,preprint server (not a publisher)
+biorxiv.org,bioRxiv,preprint or index,preprint server (not a publisher)
+medrxiv.org,medRxiv,preprint or index,preprint server (not a publisher)
+ssrn.com,SSRN,preprint or index,preprint server (not a publisher)
+archives-ouvertes.fr,HAL,preprint or index,preprint server (not a publisher)
+hal.science,HAL,preprint or index,preprint server (not a publisher)
+eprint.iacr.org,IACR ePrint,preprint or index,preprint server (not a publisher)
+ia.cr,IACR ePrint,preprint or index,preprint server (not a publisher)
+optimization-online.org,Optimization Online,preprint or index,preprint server (not a publisher)
+researchgate.net,ResearchGate,preprint or index,academic social network (not a publisher)
+academia.edu,Academia.edu,preprint or index,academic social network (not a publisher)
+adsabs.harvard.edu,NASA ADS,preprint or index,bibliographic index (not a publisher)
+inspirehep.net,INSPIRE-HEP,preprint or index,bibliographic index (not a publisher)
+semanticscholar.org,Semantic Scholar,preprint or index,bibliographic index (not a publisher)
+scopus.com,Scopus,preprint or index,bibliographic index (not a publisher)
+repec.org,RePEc,preprint or index,bibliographic index (not a publisher)
+citebase.org,Citebase,preprint or index,bibliographic index (not a publisher)
+dblp.org,dblp,preprint or index,bibliographic index (not a publisher)
+uni-trier.de,dblp,preprint or index,bibliographic index (not a publisher)
+jstor.org,JSTOR,preprint or index,digital library (not a publisher)
+numdam.org,Numdam,preprint or index,digital library (not a publisher)
+eudml.org,EuDML,preprint or index,digital library (not a publisher)
+emis.de,EMIS,preprint or index,digital library (not a publisher)
+osti.gov,OSTI,preprint or index,report repository (not a publisher)
+escholarship.org,eScholarship,preprint or index,institutional repository (not a publisher)

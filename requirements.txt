@@ -1,0 +1,9 @@
+pandas>=2.0
+pyarrow>=14
+pyyaml
+scipy
+numpy
+matplotlib
+pillow
+requests
+pytest
